@@ -29,7 +29,7 @@
   },
   "overrides": {
     "glob": "^14.0.6",
-    "minimatch": "^11.0.9",
+    "minimatch": "^11.0.10",
     "coveralls-next": {
       "js-yaml": "^4.3.2"
     }
